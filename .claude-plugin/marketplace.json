@@ -2,7 +2,7 @@
   "name": "common-agent-marketplace",
   "description": "A marketplace of Claude Code plugins covering a range of skills and agents. Manifests and skills are also readable directly by GitHub Copilot CLI.",
   "metadata": {
-    "version": "0.3.0"
+    "version": "0.3.1"
   },
   "owner": {
     "name": "Jubast",
@@ -36,7 +36,7 @@
     {
       "name": "conventional-changes",
       "description": "Files or updates the issue or work item the work is tracked against, names the branch, commits changes using micro commits with conventional commit messages, then creates or updates a pull/merge request with a conventional-commit-style title and structured body, grouping related files into logical commits and requires all four skills via a SessionStart hook.",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "source": "./plugins/conventional-changes/"
     },
     {

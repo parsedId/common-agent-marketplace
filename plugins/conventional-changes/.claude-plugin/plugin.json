@@ -1,7 +1,7 @@
 {
   "name": "conventional-changes",
   "description": "Files or updates the issue or work item the work is tracked against, names the branch, commits changes using micro commits with conventional commit messages, then creates or updates a pull/merge request with a conventional-commit-style title and structured body, grouping related files into logical commits and requires all four skills via a SessionStart hook.",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "author": {
     "name": "Jubast",
     "email": "30406814+Jubast@users.noreply.github.com"
